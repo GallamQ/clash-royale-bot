@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.1.0](https://github.com/GallamQ/clash-royale-bot/compare/v2.0.1...v2.1.0) (2026-12-02)
+
+### Features
+
+* add migration 008 adding the published_messages table ([c58ef61](https://github.com/GallamQ/clash-royale-bot/commit/c58ef61f063ee1219bcb35636ecd89cb65df1844))
+* add published messages database functions and check ([0d0b8b8](https://github.com/GallamQ/clash-royale-bot/commit/0d0b8b867ce60288744ab72374d81c077ae9ec97))
+* add publishOnce and its check ([48dbadd](https://github.com/GallamQ/clash-royale-bot/commit/48dbadda6712745147ab0006e3e06d27ea474777))
+
+### Bug Fixes
+
+* publish the absences list only once ([39170ca](https://github.com/GallamQ/clash-royale-bot/commit/39170ca9b25cd9341193c4bf354cf1f0d61e1347))
+* publish the joker losses only once ([ad495e0](https://github.com/GallamQ/clash-royale-bot/commit/ad495e0dd9b96147dba595b0625cf6a584043b9d))
+* publish the kick list only once ([26b8511](https://github.com/GallamQ/clash-royale-bot/commit/26b8511ba4f7b4527a38abdc0dd30d7f662d50df))
+* publish the weekly podium only once ([5739aad](https://github.com/GallamQ/clash-royale-bot/commit/5739aad101e3b78e51509ad94e200aaa7382874e))
+* restart the publishing services after a failure ([76da5e7](https://github.com/GallamQ/clash-royale-bot/commit/76da5e78df76aef462416bff53608015c0cb8a26)), closes [#4](https://github.com/GallamQ/clash-royale-bot/issues/4)
+
 ## [2.0.1](https://github.com/GallamQ/clash-royale-bot/compare/v2.0.0...v2.0.1) (2026-11-23)
 
 ### Bug Fixes
